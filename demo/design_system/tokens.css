@@ -1,0 +1,180 @@
+/* Smart Road Eyes — generated from tokens.json */
+
+:root, [data-theme="light"] {
+  --bg: #f3f5f9;
+  --surface: #ffffff;
+  --surface-2: #eef1f6;
+  --surface-3: #e3e8f0;
+  --border: #dce2eb;
+  --border-strong: #848fa2;
+  --ink: #121a2b;
+  --ink-muted: #4f5b6e;
+  --ink-subtle: #626e85;
+  --brand: #1d56d1;
+  --brand-hover: #1747b0;
+  --brand-soft: #e7eefc;
+  --brand-ink: #1747b0;
+  --on-brand: #ffffff;
+  --focus: #1d56d1;
+  --sev-1: #f2c14e;
+  --on-sev-1: #3a2a00;
+  --sev-2: #e2702a;
+  --on-sev-2: #2a1100;
+  --sev-3: #b3261e;
+  --on-sev-3: #ffffff;
+  --cls-pothole: #a3306f;
+  --cls-crack: #0b7285;
+  --cls-manhole: #6b7385;
+  --box-pothole: #ff4fa3;
+  --box-crack: #22d3ee;
+  --box-manhole: #d3d9e2;
+  --box-ink: #0b1019;
+  --st-pending: #8a5300;
+  --st-pending-bg: #fff3da;
+  --st-verified: #5a3db5;
+  --st-verified-bg: #f0ecff;
+  --st-assigned: #2f5577;
+  --st-assigned-bg: #e6edf4;
+  --st-fixed: #1c7139;
+  --st-fixed-bg: #e5f4ea;
+  --st-reopened: #b42318;
+  --st-reopened-bg: #fdecea;
+  --success: var(--st-fixed);
+  --warning: #b45309;
+  --danger: #c0281c;
+  --on-danger: #ffffff;
+  --conf-accept: var(--success);
+  --conf-review: var(--warning);
+  --conf-reject: var(--danger);
+  --conf-track: #e3e8f0;
+  --live: var(--success);
+  --alert-bg: #ffc21a;
+  --alert-ink: #111111;
+  --alert-rim: #c8102e;
+  --heat-1: #fff3b0;
+  --heat-2: #ffc94d;
+  --heat-3: #f98c2b;
+  --heat-4: #d9452b;
+  --heat-5: #8e1b2b;
+  --map-land: #eef1f4;
+  --map-road: #ffffff;
+  --map-water: #d3e2ee;
+  --scrim: rgba(11, 16, 25, 0.48);
+  --glass: rgba(255, 255, 255, 0.78);
+  --toast-bg: var(--ink);
+  --toast-ink: var(--surface);
+  --shadow-1: 0 1px 2px rgba(18, 26, 43, 0.06), 0 1px 1px rgba(18, 26, 43, 0.04);
+  --shadow-2: 0 8px 24px rgba(18, 26, 43, 0.10);
+  --shadow-3: 0 24px 48px rgba(18, 26, 43, 0.18);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b1019;
+  --surface: #121926;
+  --surface-2: #19222f;
+  --surface-3: #222d3d;
+  --border: #2a3546;
+  --border-strong: #5b6b83;
+  --ink: #e8edf5;
+  --ink-muted: #a7b1c2;
+  --ink-subtle: #8793a8;
+  --brand: #6f9bff;
+  --brand-hover: #8db0ff;
+  --brand-soft: #1a2a4a;
+  --brand-ink: #9dbbff;
+  --on-brand: #0b1019;
+  --focus: #8db0ff;
+  --sev-1: #f2c14e;
+  --on-sev-1: #3a2a00;
+  --sev-2: #ec7f37;
+  --on-sev-2: #2a1100;
+  --sev-3: #b3261e;
+  --on-sev-3: #ffffff;
+  --cls-pothole: #e77bb6;
+  --cls-crack: #4fc3d6;
+  --cls-manhole: #8c95a6;
+  --st-pending: #f2b85c;
+  --st-pending-bg: #33270f;
+  --st-verified: #b7a6ff;
+  --st-verified-bg: #261f45;
+  --st-assigned: #9fbad6;
+  --st-assigned-bg: #1c2836;
+  --st-fixed: #6fd08f;
+  --st-fixed-bg: #12301c;
+  --st-reopened: #ff8a80;
+  --st-reopened-bg: #3a1513;
+  --success: var(--st-fixed);
+  --warning: #f5a524;
+  --danger: #ff7a70;
+  --on-danger: #1a0503;
+  --conf-accept: var(--success);
+  --conf-review: var(--warning);
+  --conf-reject: var(--danger);
+  --conf-track: #263042;
+  --live: var(--success);
+  --map-land: #161c26;
+  --map-road: #2b3442;
+  --map-water: #14263a;
+  --scrim: rgba(0, 0, 0, 0.6);
+  --glass: rgba(18, 25, 38, 0.78);
+  --toast-bg: var(--ink);
+  --toast-ink: var(--surface);
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-3: 0 24px 48px rgba(0, 0, 0, 0.6);
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+  --touch-web: 44px;
+  --touch-drive: 56px;
+  --sidebar-w: 248px;
+  --topbar-h: 64px;
+  --drawer-w: 480px;
+  --bottomnav-h: 72px;
+  --font-sans: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+
+.t-display { font-family: var(--font-sans); font-size: 40px; line-height: 48px; font-weight: 700; letter-spacing: -0.01em; }
+
+.t-h1 { font-family: var(--font-sans); font-size: 28px; line-height: 36px; font-weight: 700; }
+
+.t-h2 { font-family: var(--font-sans); font-size: 22px; line-height: 30px; font-weight: 600; }
+
+.t-h3 { font-family: var(--font-sans); font-size: 18px; line-height: 26px; font-weight: 600; }
+
+.t-body { font-family: var(--font-sans); font-size: 15px; line-height: 24px; font-weight: 400; }
+
+.t-body-strong { font-family: var(--font-sans); font-size: 15px; line-height: 24px; font-weight: 600; }
+
+.t-body-sm { font-family: var(--font-sans); font-size: 13px; line-height: 20px; font-weight: 400; }
+
+.t-caption { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 500; }
+
+.t-overline { font-family: var(--font-sans); font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: 0.08em; }
+
+.t-kpi { font-family: var(--font-sans); font-size: 32px; line-height: 40px; font-weight: 700; }
+
+.t-num { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 500; }
+
+.t-id { font-family: var(--font-mono); font-size: 13px; line-height: 20px; font-weight: 500; }
+
+.t-alert-title { font-family: var(--font-sans); font-size: 40px; line-height: 46px; font-weight: 800; }
+
+.t-alert-distance { font-family: var(--font-sans); font-size: 64px; line-height: 68px; font-weight: 800; }
+
+.t-drive-label { font-family: var(--font-sans); font-size: 20px; line-height: 28px; font-weight: 600; }

@@ -1,0 +1,47 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<style>
+  html, body { margin: 0; background: var(--bg); }
+  .cover { position: relative; width: 960px; height: 288px; overflow: hidden; background: var(--bg); }
+  .cover svg { position: absolute; inset: 0; }
+  .slab { fill: var(--brand); }
+  .sign { fill: var(--alert-bg); }
+  .heavy { fill: var(--sev-3); }
+  .light { fill: var(--sev-1); }
+  .dash { fill: var(--alert-bg); }
+  .r-lg { rx: var(--radius-lg); }
+  .text { position: absolute; left: 40px; bottom: 36px; max-width: 440px; }
+  .name { margin: 0; font: 800 72px/0.95 var(--font-sans); color: var(--ink); letter-spacing: -0.01em; }
+  .tag { margin: 16px 0 0; font: 400 14px/20px var(--font-sans); color: var(--ink-muted); }
+</style></head>
+<body>
+<div class="cover">
+  <svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+    <!--
+      blocks: brand slab 288×304 (bleeds top and bottom) · sev-3 144×112 · alert-bg 144×160 · sev-1 tint 64×64 (radius-lg)
+      arrangement: one tall asphalt slab with two satellites stacked on its right, blocks bleed off top, bottom and right edges
+      pattern: lane dashes (literal motif: road markings) — two lanes of pills on the slab, in alert-bg; the subject is the road surface itself
+      scales: dash 12×48, pitch 72 = 48 + space-6; lanes 96 apart (space-12 × 2); rx = 6 (half the short side); block corners radius-lg; gaps space-4
+    -->
+    <rect class="slab" x="496" y="-8" width="304" height="304"/>
+    <g class="dash">
+      <rect x="590" y="0"   width="12" height="48" rx="6"/>
+      <rect x="590" y="72"  width="12" height="48" rx="6"/>
+      <rect x="590" y="144" width="12" height="48" rx="6"/>
+      <rect x="590" y="216" width="12" height="48" rx="6"/>
+      <rect x="686" y="36"  width="12" height="48" rx="6"/>
+      <rect x="686" y="108" width="12" height="48" rx="6"/>
+      <rect x="686" y="180" width="12" height="48" rx="6"/>
+      <rect x="686" y="252" width="12" height="48" rx="6"/>
+    </g>
+    <rect class="heavy r-lg" x="816" y="-14" width="160" height="126"/>
+    <rect class="sign r-lg" x="816" y="128" width="160" height="176"/>
+    <rect class="light r-lg" x="736" y="16" width="48" height="48"/>
+  </svg>
+  <div class="text">
+    <p class="name">Smart Road Eyes</p>
+    <p class="tag">Hệ thống thiết kế cho app cảnh báo ổ gà và dashboard quản lý đường</p>
+  </div>
+</div>
+</body></html>

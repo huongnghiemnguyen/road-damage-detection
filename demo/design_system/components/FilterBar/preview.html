@@ -1,0 +1,23 @@
+<!-- @dsCard group="Biểu mẫu" height=150 subtitle="Chip lọc đang bật, xoá nhanh, chuyển lớp bản đồ" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"></head>
+<body>
+
+<div style="display:flex;flex-direction:column;gap:14px;padding:20px">
+  <div class="rd-filterbar">
+    <button class="rd-chip" aria-pressed="true">Mức độ: Nặng<span class="rd-chip__x" aria-label="Bỏ lọc mức độ"><i class="fa-solid fa-xmark"></i></span></button>
+    <button class="rd-chip" aria-pressed="true">Trạng thái: Chờ xác minh<span class="rd-chip__x" aria-label="Bỏ lọc trạng thái"><i class="fa-solid fa-xmark"></i></span></button>
+    <button class="rd-chip"><i class="fa-solid fa-calendar"></i>7 ngày qua</button>
+    <button class="rd-chip"><i class="fa-solid fa-plus"></i>Loại</button>
+    <button class="rd-chip"><i class="fa-solid fa-plus"></i>Độ tin cậy</button>
+    <button class="rd-link">Xoá bộ lọc</button>
+    <span class="rd-filterbar__count">8 / 31 ổ gà</span>
+  </div>
+  <div class="rd-seg" role="group" aria-label="Lớp bản đồ">
+    <button aria-pressed="true"><i class="fa-solid fa-fire"></i>Heatmap</button>
+    <button aria-pressed="false"><i class="fa-solid fa-location-dot"></i>Điểm</button>
+    <button aria-pressed="false"><i class="fa-solid fa-circle-nodes"></i>Cụm</button>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+</body></html>

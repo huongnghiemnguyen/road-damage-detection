@@ -1,0 +1,258 @@
+{
+  "2.2.1": {
+    "so_anh": 2009,
+    "so_doi_tuong": 4737,
+    "theo_lop": {
+      "pothole": {
+        "so_doi_tuong": 1261,
+        "ti_le_pct": 26.6,
+        "so_anh_chua": 795
+      },
+      "crack": {
+        "so_doi_tuong": 2519,
+        "ti_le_pct": 53.2,
+        "so_anh_chua": 1375
+      },
+      "manhole": {
+        "so_doi_tuong": 957,
+        "ti_le_pct": 20.2,
+        "so_anh_chua": 759
+      }
+    },
+    "doi_tuong_moi_anh": {
+      "trung_binh": 2.36,
+      "trung_vi": 2.0,
+      "lon_nhat": 13,
+      "so_anh_khong_nhan": 0
+    }
+  },
+  "2.2.2": {
+    "kich_thuoc_anh": [
+      640,
+      360
+    ],
+    "thong_ke": [
+      {
+        "class": "crack",
+        "trung_vi_area_pct": 1.417,
+        "trung_vi_aspect": 1.89
+      },
+      {
+        "class": "manhole",
+        "trung_vi_area_pct": 0.458,
+        "trung_vi_aspect": 2.84
+      },
+      {
+        "class": "pothole",
+        "trung_vi_area_pct": 0.38,
+        "trung_vi_aspect": 2.25
+      }
+    ],
+    "nhom_kich_thuoc_pct": {
+      "pothole": {
+        "nhỏ": 57.2,
+        "vừa": 40.4,
+        "lớn": 2.4
+      },
+      "crack": {
+        "nhỏ": 13.4,
+        "vừa": 68.4,
+        "lớn": 18.1
+      },
+      "manhole": {
+        "nhỏ": 48.7,
+        "vừa": 50.7,
+        "lớn": 0.6
+      }
+    },
+    "P33_P66_toan_bo": {
+      "pothole": {
+        "P33": 0.00251,
+        "P66": 0.00579
+      },
+      "crack": {
+        "P33": 0.00836,
+        "P66": 0.02309
+      },
+      "manhole": {
+        "P33": 0.00313,
+        "P66": 0.00621
+      }
+    }
+  },
+  "2.2.3": {
+    "ti_le_tam_o_nua_duoi_anh_pct": 92.3,
+    "y_center_trung_vi": 0.667,
+    "x_center_trung_vi": 0.433
+  },
+  "2.3.1": {
+    "kiem_tra": {
+      "Ảnh không mở được": 0,
+      "Ảnh khác kích thước phổ biến": 0,
+      "Nhóm ảnh trùng nội dung (MD5)": 5,
+      "Ảnh không có file nhãn": 0,
+      "File nhãn không có ảnh": 0,
+      "File nhãn rỗng": 0,
+      "Dòng nhãn sai định dạng": 0,
+      "Mã lớp không hợp lệ": 0,
+      "Tọa độ ngoài [0,1]": 0,
+      "Khung kích thước <= 0": 1,
+      "Khung tràn ra ngoài ảnh": 45,
+      "Khung trùng lặp trong cùng ảnh": 0
+    },
+    "kich_thuoc_anh": {
+      "640x360": 2009
+    },
+    "vi_du_anh_trung": [
+      [
+        "vlcsnap-2025-02-19-15h03m10s511.jpg",
+        "vlcsnap-2025-02-19-15h02m56s842.jpg"
+      ],
+      [
+        "vlcsnap-2025-02-19-14h41m29s105.jpg",
+        "vlcsnap-2025-02-19-14h41m49s395.jpg"
+      ],
+      [
+        "vlcsnap-2025-02-18-17h11m34s646.jpg",
+        "vlcsnap-2025-02-18-18h30m17s408.jpg"
+      ],
+      [
+        "vlcsnap-2025-02-18-17h03m41s574.jpg",
+        "vlcsnap-2025-02-18-17h04m14s457.jpg"
+      ],
+      [
+        "vlcsnap-2025-02-26-20h36m04s054.jpg",
+        "vlcsnap-2025-02-26-20h36m03s983.jpg"
+      ]
+    ]
+  },
+  "2.3.1_lam_sach": {
+    "anh_bi_loai": [
+      "vlcsnap-2025-02-18-17h04m14s457",
+      "vlcsnap-2025-02-18-18h30m17s408",
+      "vlcsnap-2025-02-19-14h41m49s395",
+      "vlcsnap-2025-02-19-15h03m10s511",
+      "vlcsnap-2025-02-26-20h36m04s054"
+    ],
+    "so_khung_bi_cat": 63,
+    "so_khung_bo": 1,
+    "so_anh_con_lai": 2004,
+    "so_doi_tuong_con_lai": 4719,
+    "theo_lop_sau_lam_sach": {
+      "pothole": 1257,
+      "crack": 2508,
+      "manhole": 954
+    }
+  },
+  "2.3.2": {
+    "so_nhan_da_giac": 4737,
+    "so_file_khong_khop": 0,
+    "sai_lech_toa_do_lon_nhat": 5.000000000143778e-07,
+    "doi_chieu_coco": [
+      {
+        "Lớp": "pothole",
+        "labels-YOLO": 1261,
+        "COCO json": 1261,
+        "Chênh lệch": 0
+      },
+      {
+        "Lớp": "crack",
+        "labels-YOLO": 2519,
+        "COCO json": 2519,
+        "Chênh lệch": 0
+      },
+      {
+        "Lớp": "manhole",
+        "labels-YOLO": 957,
+        "COCO json": 957,
+        "Chênh lệch": 0
+      }
+    ],
+    "so_anh_coco": 2009
+  },
+  "2.3.3": {
+    "tham_so": {
+      "fliplr": 0.5,
+      "flipud": 0.0,
+      "degrees": 0.0,
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "mosaic": 1.0,
+      "mixup": 0.0
+    }
+  },
+  "2.3.4": {
+    "ti_le_mat_can_bang": 2.63,
+    "dong_xuat_hien": {
+      "pothole": {
+        "pothole": 792,
+        "crack": 512,
+        "manhole": 236
+      },
+      "crack": {
+        "pothole": 512,
+        "crack": 1372,
+        "manhole": 285
+      },
+      "manhole": {
+        "pothole": 236,
+        "crack": 285,
+        "manhole": 757
+      }
+    },
+    "mo_phong_nhan_ban": [
+      {
+        "Lớp": "pothole",
+        "Tỉ lệ ban đầu (%)": 26.6,
+        "Sau khi nhân đôi ảnh có ổ gà (%)": 34.9
+      },
+      {
+        "Lớp": "crack",
+        "Tỉ lệ ban đầu (%)": 53.1,
+        "Sau khi nhân đôi ảnh có ổ gà (%)": 47.6
+      },
+      {
+        "Lớp": "manhole",
+        "Tỉ lệ ban đầu (%)": 20.2,
+        "Sau khi nhân đôi ảnh có ổ gà (%)": 17.5
+      }
+    ],
+    "phan_bo_chia_tap": {
+      "train": {
+        "pothole": 852,
+        "crack": 1768,
+        "manhole": 657,
+        "Số ảnh": 1402
+      },
+      "val": {
+        "pothole": 281,
+        "crack": 490,
+        "manhole": 194,
+        "Số ảnh": 401
+      },
+      "test": {
+        "pothole": 124,
+        "crack": 250,
+        "manhole": 103,
+        "Số ảnh": 201
+      }
+    },
+    "P33_P66_train_cho_DSS": {
+      "pothole": {
+        "P33": 0.0026,
+        "P66": 0.00612
+      },
+      "crack": {
+        "P33": 0.00834,
+        "P66": 0.02322
+      },
+      "manhole": {
+        "P33": 0.00311,
+        "P66": 0.00611
+      }
+    }
+  }
+}

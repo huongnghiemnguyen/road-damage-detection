@@ -1,0 +1,9 @@
+# Chính sách duyệt báo cáo và điều kiện cảnh báo (giá trị khởi đầu, sẽ chỉnh theo đường F1 trên tập validation).
+confidence:
+  accept: 0.50   # >= accept: nhận tự động
+  review: 0.25   # >= review và < accept: chờ người duyệt; thấp hơn: loại
+  per_class: {}  # ví dụ: crack: {accept: 0.60, review: 0.30}
+
+alert:
+  min_sightings: 2          # số lần thấy tối thiểu nếu chưa được quản lý xác minh
+  blocked_statuses: [fixed] # ổ gà đã sửa thì không cảnh báo nữa

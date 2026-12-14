@@ -1,0 +1,12 @@
+[project]
+name = "roaddamage"
+version = "0.1.0"
+description = "Road damage detection backend: aggregation, severity and decision logic"
+requires-python = ">=3.10"
+dependencies = ["pyyaml"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+# tests/server is run with unittest (see its docstring); its package name would shadow the real `server` package under pytest.
+testpaths = ["tests/unit"]
+addopts = "-ra"

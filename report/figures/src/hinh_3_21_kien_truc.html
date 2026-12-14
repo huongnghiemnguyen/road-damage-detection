@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Hình 3.21 Kiến trúc tích hợp</title>
+<style>
+  html, body { margin: 0; background: #fff; }
+  svg { display: block; font-family: Arial, "Helvetica Neue", sans-serif; }
+  .gt { font-size: 23px; font-weight: 700; fill: #111827; }
+  .bt { font-size: 21px; font-weight: 700; fill: #111827; }
+  .tx { font-size: 17px; fill: #374151; }
+  .ep { font-size: 16px; fill: #1f2937; font-family: Consolas, "Courier New", monospace; }
+  .lb { font-size: 16px; fill: #374151; font-style: italic; }
+  .group { fill: #f8fafc; stroke: #64748b; stroke-width: 2; }
+  .dev { fill: #eaf2fd; stroke: #2f6fd6; stroke-width: 2.5; }
+  .srv { fill: #ffffff; stroke: #475569; stroke-width: 2.5; }
+  .dss { fill: #fdf3e3; stroke: #c27a12; stroke-width: 2.5; }
+  .yolo { fill: #e8f5ec; stroke: #1f8a4c; stroke-width: 2.5; }
+  .db { fill: #f1eefc; stroke: #6d4fd1; stroke-width: 2.5; }
+  .prop { fill: #ffffff; stroke: #6b7280; stroke-width: 2.5; stroke-dasharray: 9 6; }
+  .out { fill: #ffffff; stroke: #334155; stroke-width: 2.5; }
+  .ar { stroke: #334155; stroke-width: 3; fill: none; }
+  .ard { stroke: #334155; stroke-width: 2.5; fill: none; stroke-dasharray: 8 6; }
+</style></head>
+<body>
+<svg width="1800" height="1010" viewBox="0 0 1800 1010" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- ============ 1. Thiết bị thu nhận ============ -->
+  <rect class="group" x="30" y="30" width="430" height="890" rx="14"/>
+  <text class="gt" x="245" y="72" text-anchor="middle">(1) Thiết bị thu nhận</text>
+  <text class="tx" x="245" y="100" text-anchor="middle">Điện thoại, camera hành trình trên ô tô</text>
+
+  <rect class="dev" x="55" y="130" width="380" height="330" rx="10"/>
+  <text class="bt" x="245" y="170" text-anchor="middle">Cách 1 · Gọi API</text>
+  <text class="tx" x="245" y="196" text-anchor="middle">(đề xuất cho giai đoạn đầu)</text>
+  <text class="tx" x="80" y="240">• Ứng dụng chỉ chụp ảnh và gửi đi</text>
+  <text class="tx" x="80" y="272">• Gửi kèm ảnh, tọa độ GPS, thời gian</text>
+  <text class="tx" x="80" y="304">• Nhận diện chạy trên máy chủ, không</text>
+  <text class="tx" x="96" y="328">phụ thuộc cấu hình điện thoại</text>
+  <text class="tx" x="80" y="360">• Cần kết nối mạng</text>
+  <text class="ep" x="245" y="430" text-anchor="middle">POST /api/reports</text>
+
+  <rect class="dev" x="55" y="490" width="380" height="400" rx="10"/>
+  <text class="bt" x="245" y="530" text-anchor="middle">Cách 2 · Nhúng SDK</text>
+  <text class="tx" x="245" y="556" text-anchor="middle">(nhận diện ngay trên thiết bị)</text>
+  <text class="tx" x="80" y="600">• Mô hình YOLO xuất sang dạng nhẹ</text>
+  <text class="tx" x="96" y="624">TFLite (Android) / CoreML (iOS)</text>
+  <text class="tx" x="80" y="656">• Chỉ gửi khi có phát hiện, kèm kết</text>
+  <text class="tx" x="96" y="680">quả nhận diện, ảnh, GPS, thời gian</text>
+  <text class="tx" x="80" y="712">• Tiết kiệm dữ liệu di động</text>
+  <text class="tx" x="80" y="744">• Chưa đo tốc độ trên điện thoại</text>
+  <text class="tx" x="96" y="768">(FPS ở Chương 3 đo trên GPU T4)</text>
+  <text class="ep" x="245" y="860" text-anchor="middle">POST /api/reports</text>
+
+  <!-- ============ 2. Máy chủ API ============ -->
+  <rect class="group" x="570" y="30" width="640" height="890" rx="14"/>
+  <text class="gt" x="890" y="72" text-anchor="middle">(2) Máy chủ API (FastAPI)</text>
+  <text class="tx" x="890" y="100" text-anchor="middle">Một điểm kết nối duy nhất cho mọi ứng dụng</text>
+
+  <rect class="srv" x="660" y="130" width="500" height="100" rx="10"/>
+  <text class="bt" x="910" y="170" text-anchor="middle">Tiếp nhận báo cáo</text>
+  <text class="tx" x="910" y="200" text-anchor="middle">Xác thực ứng dụng gửi, kiểm tra dữ liệu</text>
+
+  <rect class="prop" x="660" y="270" width="500" height="100" rx="10"/>
+  <text class="bt" x="910" y="310" text-anchor="middle">Làm mờ khuôn mặt, biển số xe</text>
+  <text class="tx" x="910" y="340" text-anchor="middle">Trước khi lưu và hiển thị ảnh (đề xuất)</text>
+
+  <rect class="yolo" x="660" y="410" width="500" height="100" rx="10"/>
+  <text class="bt" x="910" y="450" text-anchor="middle">Mô hình YOLO11n</text>
+  <text class="tx" x="910" y="480" text-anchor="middle">best_final.pt · imgsz 960 · ngưỡng tin cậy 0,25</text>
+
+  <rect class="dss" x="660" y="550" width="500" height="160" rx="10"/>
+  <text class="bt" x="910" y="590" text-anchor="middle">Mô-đun DSS (mục 1.3.2)</text>
+  <text class="tx" x="910" y="620" text-anchor="middle">Phân mức độ · gộp vị trí trong 15 m · điểm ưu tiên</text>
+  <text class="tx" x="910" y="652" text-anchor="middle">Độ tin cậy ≥ 0,50: nhận tự động</text>
+  <text class="tx" x="910" y="680" text-anchor="middle">0,25–0,50: chờ cán bộ duyệt · &lt; 0,25: loại</text>
+
+  <rect class="db" x="660" y="750" width="500" height="100" rx="10"/>
+  <text class="bt" x="910" y="790" text-anchor="middle">Cơ sở dữ liệu</text>
+  <text class="tx" x="910" y="820" text-anchor="middle">Báo cáo · vị trí hư hỏng · trạng thái · nhật ký</text>
+
+  <!-- luồng trong máy chủ -->
+  <line class="ar" x1="910" y1="230" x2="910" y2="266" marker-end="url(#a)"/>
+  <line class="ar" x1="910" y1="370" x2="910" y2="406" marker-end="url(#a)"/>
+  <line class="ar" x1="910" y1="510" x2="910" y2="546" marker-end="url(#a)"/>
+  <line class="ar" x1="910" y1="710" x2="910" y2="746" marker-end="url(#a)"/>
+  <!-- đường tắt cho SDK: đã có kết quả nhận diện, bỏ qua YOLO -->
+  <path class="ard" d="M660 320 H610 V630 H654" marker-end="url(#a)"/>
+  <text class="lb" x="600" y="445" text-anchor="middle" transform="rotate(-90 600 445)">Cách 2: đã có kết quả, bỏ qua YOLO</text>
+
+  <!-- thiết bị -> máy chủ -->
+  <path class="ar" d="M435 295 H520 V180 H654" marker-end="url(#a)"/>
+  <path class="ar" d="M435 690 H520 V180" />
+
+  <!-- ============ 3. Ứng dụng đầu cuối ============ -->
+  <rect class="group" x="1320" y="30" width="450" height="890" rx="14"/>
+  <text class="gt" x="1545" y="72" text-anchor="middle">(3) Ứng dụng đầu cuối</text>
+  <text class="tx" x="1545" y="100" text-anchor="middle">Đọc và cập nhật dữ liệu qua API</text>
+
+  <rect class="out" x="1345" y="130" width="400" height="230" rx="10"/>
+  <text class="bt" x="1545" y="170" text-anchor="middle">Dashboard cơ quan quản lý</text>
+  <text class="tx" x="1370" y="210">• Bản đồ, xếp hạng ưu tiên sửa chữa</text>
+  <text class="tx" x="1370" y="240">• Duyệt báo cáo trong hàng chờ</text>
+  <text class="tx" x="1370" y="270">• Cập nhật trạng thái, giao việc</text>
+  <text class="ep" x="1545" y="310" text-anchor="middle">GET /api/reports</text>
+  <text class="ep" x="1545" y="336" text-anchor="middle">PATCH /api/reports/{id}</text>
+
+  <rect class="out" x="1345" y="400" width="400" height="230" rx="10"/>
+  <text class="bt" x="1545" y="440" text-anchor="middle">Ứng dụng số địa phương</text>
+  <text class="tx" x="1545" y="474" text-anchor="middle">VNeID, iHanoi, Hue-S,</text>
+  <text class="tx" x="1545" y="498" text-anchor="middle">Công dân số TP.HCM</text>
+  <text class="tx" x="1370" y="536">• Thêm màn hình gửi ảnh (API/SDK)</text>
+  <text class="ep" x="1545" y="580" text-anchor="middle">POST /api/reports</text>
+  <text class="ep" x="1545" y="606" text-anchor="middle">GET /api/hazards</text>
+
+  <rect class="out" x="1345" y="670" width="400" height="220" rx="10"/>
+  <text class="bt" x="1545" y="710" text-anchor="middle">Ứng dụng bản đồ, gọi xe</text>
+  <text class="tx" x="1370" y="750">• Cảnh báo tài xế khi tới gần</text>
+  <text class="tx" x="1386" y="774">điểm hư hỏng đang mở</text>
+  <text class="tx" x="1370" y="806">• Có thể tránh tuyến đường xấu</text>
+  <text class="ep" x="1545" y="856" text-anchor="middle">GET /api/hazards</text>
+
+  <!-- máy chủ <-> ứng dụng -->
+  <path class="ar" d="M1166 800 H1250 V245 H1339" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path class="ar" d="M1250 515 H1339" marker-end="url(#a)"/>
+  <path class="ar" d="M1250 780 H1339" marker-end="url(#a)"/>
+  <circle cx="1250" cy="515" r="5" fill="#334155"/>
+  <circle cx="1250" cy="780" r="5" fill="#334155"/>
+
+  <!-- chú thích -->
+  <line class="ar" x1="40" y1="968" x2="100" y2="968" marker-end="url(#a)"/>
+  <text class="tx" x="112" y="974">Luồng dữ liệu</text>
+  <line class="ard" x1="290" y1="968" x2="350" y2="968" marker-end="url(#a)"/>
+  <text class="tx" x="362" y="974">Luồng khi nhận diện trên thiết bị (Cách 2)</text>
+  <rect class="prop" x="790" y="952" width="60" height="32" rx="6"/>
+  <text class="tx" x="862" y="974">Bước đề xuất, chưa cài đặt trong nguyên mẫu</text>
+</svg>
+</body></html>

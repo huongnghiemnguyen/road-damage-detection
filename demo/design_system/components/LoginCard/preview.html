@@ -1,0 +1,26 @@
+<!-- @dsCard group="Biểu mẫu" height=560 width=900 subtitle="Đăng nhập nhân viên (C0)" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"></head>
+<body>
+
+<div style="position:relative;display:grid;place-items:center;height:560px;overflow:hidden;background:var(--bg)">
+  <svg viewBox="0 0 900 560" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%" aria-hidden="true">
+    <rect width="900" height="560" style="fill:var(--brand-soft)"/>
+    <polygon points="330,560 570,560 470,250 430,250" style="fill:var(--surface-3)"/>
+    <g style="fill:var(--alert-bg)"><rect x="445" y="520" width="10" height="40"/><rect x="446" y="440" width="8" height="40"/><rect x="447" y="380" width="6" height="30"/><rect x="448" y="330" width="4" height="22"/><rect x="449" y="290" width="2" height="14"/></g>
+    <path d="M0 270 Q 220 210 430 250 L 470 250 Q 690 205 900 260 L 900 280 L 0 280 Z" style="fill:var(--border)"/>
+  </svg>
+  <form class="rd-login" style="position:relative" onsubmit="event.preventDefault()">
+    <h1 class="rd-login__title">Đăng nhập</h1>
+    <div class="rd-field"><label class="rd-label" for="u">Tên đăng nhập</label>
+      <div class="rd-control"><i class="fa-solid fa-user rd-control__icon"></i><input id="u" class="rd-input" autocomplete="username" placeholder="ten.dangnhap"></div></div>
+    <div class="rd-field"><label class="rd-label" for="p">Mật khẩu</label>
+      <div class="rd-control"><i class="fa-solid fa-lock rd-control__icon"></i><input id="p" type="password" class="rd-input" autocomplete="current-password" placeholder="••••••••">
+      <button type="button" class="rd-btn rd-btn--ghost rd-btn--icon rd-control__action" aria-label="Hiện mật khẩu"><i class="fa-solid fa-eye-slash"></i></button></div></div>
+    <div class="rd-login__row"><label class="rd-check"><input type="checkbox">Ghi nhớ đăng nhập</label><button type="button" class="rd-link">Quên mật khẩu?</button></div>
+    <button class="rd-btn rd-btn--primary rd-btn--block">Đăng nhập</button>
+    <p class="rd-login__note">Chỉ dành cho nhân viên quản lý. Tài khoản do quản trị viên cấp.</p>
+  </form>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+</body></html>

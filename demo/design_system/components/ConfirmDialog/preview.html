@@ -1,0 +1,23 @@
+<!-- @dsCard group="Lớp phủ" height=480 width=600 subtitle="Xác nhận đổi cấu hình (C2)" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"></head>
+<body>
+
+<div style="display:grid;place-items:center;height:480px;padding:16px;background:var(--scrim)">
+<div class="rd-dialog" role="dialog" aria-modal="true" aria-labelledby="dt">
+  <span class="rd-dialog__icon"><i class="fa-solid fa-triangle-exclamation"></i></span>
+  <h2 class="rd-dialog__title" id="dt">Lưu thay đổi ngưỡng?</h2>
+  <p style="margin:0;color:var(--ink-muted)">Thay đổi này áp dụng cho toàn hệ thống. Lưu thay đổi?</p>
+  <div class="rd-diff">
+    <span>Ngưỡng nhận tự động</span><span class="rd-diff__old">0,50</span><i class="fa-solid fa-arrow-right rd-muted"></i><span class="rd-diff__new">0,60</span>
+    <span>Ngưỡng chờ duyệt</span><span class="rd-diff__old">0,25</span><i class="fa-solid fa-arrow-right rd-muted"></i><span class="rd-diff__new">0,30</span>
+  </div>
+  <div class="rd-banner rd-banner--warning"><i class="fa-solid fa-circle-info"></i>Với ngưỡng này, khoảng 12 báo cáo sẽ vào hàng chờ.</div>
+  <div class="rd-dialog__actions">
+    <button class="rd-link">Khôi phục mặc định</button>
+    <button class="rd-btn rd-btn--ghost">Huỷ</button>
+    <button class="rd-btn rd-btn--primary">Lưu thay đổi</button>
+  </div>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+</body></html>

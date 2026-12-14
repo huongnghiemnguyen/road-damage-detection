@@ -1,0 +1,13 @@
+# Mức nghiêm trọng theo tỉ lệ diện tích khung / ảnh (area_ratio).
+# Ngưỡng là [P33, P66] tạm tính trên toàn bộ dữ liệu (nguồn: demo/mock_reports.json).
+# level 1 = nhẹ (< P33), 2 = trung bình (< P66), 3 = nặng (>= P66).
+thresholds_area_ratio:
+  pothole: [0.00251, 0.00579]
+  crack: [0.00836, 0.02309]
+  manhole: [0.00313, 0.00621]
+
+# Trọng số khi tính ưu tiên sửa chữa. manhole = 0 vì nắp cống không phải hư hỏng.
+class_weights:
+  pothole: 1.0
+  crack: 0.5
+  manhole: 0.0

@@ -1,0 +1,1900 @@
+{
+  "note": "DU LIEU MO PHONG phuc vu demo. GPS, ma xe, thoi gian, do tin cay la ngau nhien; loai hu hong, khung bao, anh lay tu Road Damage Dataset (Kaggle).",
+  "thresholds_area_ratio_P33_P66_tam_tinh": {
+    "pothole": [
+      0.00251,
+      0.00579
+    ],
+    "crack": [
+      0.00836,
+      0.02309
+    ],
+    "manhole": [
+      0.00313,
+      0.00621
+    ]
+  },
+  "class_weights": {
+    "pothole": 1.0,
+    "crack": 0.5,
+    "manhole": 0.0
+  },
+  "reports": [
+    {
+      "report_id": "7e10dba1-1e87-4625-9af5-e3343d5d798f",
+      "vehicle_id": "XE-009",
+      "timestamp": "2026-11-04T00:52:00",
+      "lat": 10.728889,
+      "lng": 106.718095,
+      "image_url": "images/vlcsnap-00128.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.41,
+          "bbox": {
+            "x_center": 0.2977,
+            "y_center": 0.7097,
+            "width": 0.2172,
+            "height": 0.1028
+          },
+          "area_ratio": 0.02232,
+          "severity": "Trung binh",
+          "score": 0.41
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "c22cc79a-1b2d-4c62-b6a7-a89bfbeb0cde",
+      "vehicle_id": "XE-003",
+      "timestamp": "2026-11-03T17:42:00",
+      "lat": 10.728893,
+      "lng": 106.718041,
+      "image_url": "images/vlcsnap-00078.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.72,
+          "bbox": {
+            "x_center": 0.6008,
+            "y_center": 0.6528,
+            "width": 0.0797,
+            "height": 0.0556
+          },
+          "area_ratio": 0.00443,
+          "severity": "Trung binh",
+          "score": 0.0
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.42,
+          "bbox": {
+            "x_center": 0.5992,
+            "y_center": 0.6542,
+            "width": 0.0766,
+            "height": 0.0528
+          },
+          "area_ratio": 0.00404,
+          "severity": "Trung binh",
+          "score": 0.84
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "128db8ff-ca1a-4ffa-8d61-ba2cf4e12971",
+      "vehicle_id": "XE-014",
+      "timestamp": "2026-11-03T18:11:00",
+      "lat": 10.72898,
+      "lng": 106.717911,
+      "image_url": "images/vlcsnap-2025-02-18-17h06m28s723.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.79,
+          "bbox": {
+            "x_center": 0.0992,
+            "y_center": 0.6472,
+            "width": 0.2016,
+            "height": 0.1222
+          },
+          "area_ratio": 0.02464,
+          "severity": "Nang",
+          "score": 1.185
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.79,
+          "bbox": {
+            "x_center": 0.3727,
+            "y_center": 0.6569,
+            "width": 0.2516,
+            "height": 0.075
+          },
+          "area_ratio": 0.01887,
+          "severity": "Trung binh",
+          "score": 0.79
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "3cba4566-b219-431c-94e8-0676a25fb87b",
+      "vehicle_id": "XE-011",
+      "timestamp": "2026-11-04T09:52:00",
+      "lat": 10.728862,
+      "lng": 106.718183,
+      "image_url": "images/vlcsnap-2025-02-19-16h22m34s909.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.84,
+          "bbox": {
+            "x_center": 0.218,
+            "y_center": 0.6403,
+            "width": 0.1328,
+            "height": 0.1306
+          },
+          "area_ratio": 0.01734,
+          "severity": "Trung binh",
+          "score": 0.84
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.78,
+          "bbox": {
+            "x_center": 0.425,
+            "y_center": 0.7361,
+            "width": 0.1469,
+            "height": 0.1778
+          },
+          "area_ratio": 0.02611,
+          "severity": "Nang",
+          "score": 1.17
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "0b7591bb-273f-44a2-96f8-79e423d06b79",
+      "vehicle_id": "XE-020",
+      "timestamp": "2026-11-04T06:13:00",
+      "lat": 10.729123,
+      "lng": 106.718092,
+      "image_url": "images/vlcsnap-00109.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.45,
+          "bbox": {
+            "x_center": 0.4406,
+            "y_center": 0.7542,
+            "width": 0.1281,
+            "height": 0.0806
+          },
+          "area_ratio": 0.01032,
+          "severity": "Nang",
+          "score": 0.0
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.45,
+          "bbox": {
+            "x_center": 0.3844,
+            "y_center": 0.6417,
+            "width": 0.1031,
+            "height": 0.0944
+          },
+          "area_ratio": 0.00974,
+          "severity": "Trung binh",
+          "score": 0.45
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.87,
+          "bbox": {
+            "x_center": 0.1641,
+            "y_center": 0.7542,
+            "width": 0.1531,
+            "height": 0.1139
+          },
+          "area_ratio": 0.01744,
+          "severity": "Trung binh",
+          "score": 0.87
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "9a011581-f510-4b52-a95e-7bf0ed8d98df",
+      "vehicle_id": "XE-013",
+      "timestamp": "2026-11-02T03:31:00",
+      "lat": 10.729021,
+      "lng": 106.718132,
+      "image_url": "images/vlcsnap-00155.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.94,
+          "bbox": {
+            "x_center": 0.3469,
+            "y_center": 0.7028,
+            "width": 0.5469,
+            "height": 0.2278
+          },
+          "area_ratio": 0.12457,
+          "severity": "Nang",
+          "score": 1.41
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "6d2a4be5-a25a-4fdf-8b90-05206854143f",
+      "vehicle_id": "XE-008",
+      "timestamp": "2026-11-10T01:05:00",
+      "lat": 10.795416,
+      "lng": 106.721332,
+      "image_url": "images/vlcsnap-2025-02-19-14h21m40s743.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.51,
+          "bbox": {
+            "x_center": 0.4227,
+            "y_center": 0.5694,
+            "width": 0.0609,
+            "height": 0.0278
+          },
+          "area_ratio": 0.00169,
+          "severity": "Nhe",
+          "score": 0.0
+        },
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.44,
+          "bbox": {
+            "x_center": 0.3156,
+            "y_center": 0.5347,
+            "width": 0.05,
+            "height": 0.025
+          },
+          "area_ratio": 0.00125,
+          "severity": "Nhe",
+          "score": 0.0
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "2e714d24-17bd-4d41-b555-3be86dfa18ba",
+      "vehicle_id": "XE-003",
+      "timestamp": "2026-11-08T04:20:00",
+      "lat": 10.795554,
+      "lng": 106.721514,
+      "image_url": "images/vlcsnap-2025-02-26-20h36m39s333.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.46,
+          "bbox": {
+            "x_center": 0.4719,
+            "y_center": 0.5847,
+            "width": 0.0875,
+            "height": 0.1861
+          },
+          "area_ratio": 0.01628,
+          "severity": "Trung binh",
+          "score": 0.46
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.55,
+          "bbox": {
+            "x_center": 0.4859,
+            "y_center": 0.8444,
+            "width": 0.1313,
+            "height": 0.1778
+          },
+          "area_ratio": 0.02333,
+          "severity": "Nang",
+          "score": 0.825
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.75,
+          "bbox": {
+            "x_center": 0.0852,
+            "y_center": 0.7681,
+            "width": 0.1703,
+            "height": 0.2361
+          },
+          "area_ratio": 0.04021,
+          "severity": "Nang",
+          "score": 1.125
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.6,
+          "bbox": {
+            "x_center": 0.1695,
+            "y_center": 0.6278,
+            "width": 0.1547,
+            "height": 0.0611
+          },
+          "area_ratio": 0.00945,
+          "severity": "Trung binh",
+          "score": 0.6
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.6,
+          "bbox": {
+            "x_center": 0.1313,
+            "y_center": 0.7222,
+            "width": 0.0594,
+            "height": 0.05
+          },
+          "area_ratio": 0.00297,
+          "severity": "Trung binh",
+          "score": 1.2
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.52,
+          "bbox": {
+            "x_center": 0.3187,
+            "y_center": 0.6111,
+            "width": 0.0781,
+            "height": 0.0389
+          },
+          "area_ratio": 0.00304,
+          "severity": "Trung binh",
+          "score": 1.04
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.55,
+          "bbox": {
+            "x_center": 0.4242,
+            "y_center": 0.6861,
+            "width": 0.0984,
+            "height": 0.0889
+          },
+          "area_ratio": 0.00875,
+          "severity": "Nang",
+          "score": 1.65
+        },
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.92,
+          "bbox": {
+            "x_center": 0.7172,
+            "y_center": 0.7681,
+            "width": 0.1062,
+            "height": 0.0528
+          },
+          "area_ratio": 0.00561,
+          "severity": "Trung binh",
+          "score": 0.0
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "dcdc0aa6-de5a-4bbb-a26b-f6b5c2636a35",
+      "vehicle_id": "XE-018",
+      "timestamp": "2026-11-03T17:58:00",
+      "lat": 10.795574,
+      "lng": 106.721637,
+      "image_url": "images/vlcsnap-2025-02-18-17h02m23s142.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.65,
+          "bbox": {
+            "x_center": 0.3719,
+            "y_center": 0.8569,
+            "width": 0.1313,
+            "height": 0.0972
+          },
+          "area_ratio": 0.01276,
+          "severity": "Nang",
+          "score": 1.95
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.55,
+          "bbox": {
+            "x_center": 0.4383,
+            "y_center": 0.6444,
+            "width": 0.0672,
+            "height": 0.0778
+          },
+          "area_ratio": 0.00523,
+          "severity": "Trung binh",
+          "score": 1.1
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.91,
+          "bbox": {
+            "x_center": 0.5727,
+            "y_center": 0.6319,
+            "width": 0.1141,
+            "height": 0.0861
+          },
+          "area_ratio": 0.00982,
+          "severity": "Nang",
+          "score": 2.73
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "0c34dd5f-03d2-47b3-a6be-3b68e31db8c7",
+      "vehicle_id": "XE-011",
+      "timestamp": "2026-11-05T19:32:00",
+      "lat": 10.850907,
+      "lng": 106.771884,
+      "image_url": "images/vlcsnap-2025-02-26-20h32m55s236.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.42,
+          "bbox": {
+            "x_center": 0.75,
+            "y_center": 0.7792,
+            "width": 0.1187,
+            "height": 0.0694
+          },
+          "area_ratio": 0.00825,
+          "severity": "Nang",
+          "score": 0.0
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "b7f18c9e-265c-4c5a-bd5a-3a8806c5bc3a",
+      "vehicle_id": "XE-015",
+      "timestamp": "2026-11-02T21:00:00",
+      "lat": 10.850906,
+      "lng": 106.771899,
+      "image_url": "images/vlcsnap-2025-02-26-20h37m40s378.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.79,
+          "bbox": {
+            "x_center": 0.1773,
+            "y_center": 0.7819,
+            "width": 0.3203,
+            "height": 0.1972
+          },
+          "area_ratio": 0.06317,
+          "severity": "Nang",
+          "score": 1.185
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.52,
+          "bbox": {
+            "x_center": 0.4836,
+            "y_center": 0.775,
+            "width": 0.1953,
+            "height": 0.2611
+          },
+          "area_ratio": 0.051,
+          "severity": "Nang",
+          "score": 0.78
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.67,
+          "bbox": {
+            "x_center": 0.4391,
+            "y_center": 0.5528,
+            "width": 0.025,
+            "height": 0.0222
+          },
+          "area_ratio": 0.00056,
+          "severity": "Nhe",
+          "score": 0.67
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "d75927ac-38f0-426c-a32f-35ab92aeb308",
+      "vehicle_id": "XE-005",
+      "timestamp": "2026-11-07T01:08:00",
+      "lat": 10.761997,
+      "lng": 106.660102,
+      "image_url": "images/vlcsnap-2025-02-18-18h35m52s235.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.81,
+          "bbox": {
+            "x_center": 0.4117,
+            "y_center": 0.5375,
+            "width": 0.0641,
+            "height": 0.0639
+          },
+          "area_ratio": 0.00409,
+          "severity": "Trung binh",
+          "score": 0.0
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.64,
+          "bbox": {
+            "x_center": 0.0516,
+            "y_center": 0.5125,
+            "width": 0.1,
+            "height": 0.0694
+          },
+          "area_ratio": 0.00694,
+          "severity": "Nhe",
+          "score": 0.32
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.72,
+          "bbox": {
+            "x_center": 0.5328,
+            "y_center": 0.5347,
+            "width": 0.1,
+            "height": 0.0694
+          },
+          "area_ratio": 0.00694,
+          "severity": "Nhe",
+          "score": 0.36
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.6,
+          "bbox": {
+            "x_center": 0.1555,
+            "y_center": 0.4292,
+            "width": 0.0578,
+            "height": 0.0306
+          },
+          "area_ratio": 0.00177,
+          "severity": "Nhe",
+          "score": 0.3
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "1e918bb6-7dc1-42ff-93e0-7fde8f4f55e9",
+      "vehicle_id": "XE-014",
+      "timestamp": "2026-11-08T00:51:00",
+      "lat": 10.761825,
+      "lng": 106.659953,
+      "image_url": "images/vlcsnap-00214.jpg",
+      "status": "da_xac_minh",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.75,
+          "bbox": {
+            "x_center": 0.8539,
+            "y_center": 0.7597,
+            "width": 0.0984,
+            "height": 0.0639
+          },
+          "area_ratio": 0.00629,
+          "severity": "Nang",
+          "score": 0.0
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "3fd9cdf4-f538-45eb-ae81-fc066e3b56f6",
+      "vehicle_id": "XE-018",
+      "timestamp": "2026-11-11T01:03:00",
+      "lat": 10.762177,
+      "lng": 106.660072,
+      "image_url": "images/vlcsnap-2025-02-19-14h16m49s024.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.54,
+          "bbox": {
+            "x_center": 0.3219,
+            "y_center": 0.6806,
+            "width": 0.1281,
+            "height": 0.2778
+          },
+          "area_ratio": 0.03559,
+          "severity": "Nang",
+          "score": 0.81
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "5b3f613f-ac1b-4fbf-91f4-3d1a883ab0ce",
+      "vehicle_id": "XE-011",
+      "timestamp": "2026-11-02T12:27:00",
+      "lat": 10.761917,
+      "lng": 106.659863,
+      "image_url": "images/vlcsnap-2025-02-19-14h53m03s993.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.89,
+          "bbox": {
+            "x_center": 0.3609,
+            "y_center": 0.6389,
+            "width": 0.1063,
+            "height": 0.1778
+          },
+          "area_ratio": 0.01889,
+          "severity": "Trung binh",
+          "score": 0.89
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.81,
+          "bbox": {
+            "x_center": 0.4492,
+            "y_center": 0.75,
+            "width": 0.1109,
+            "height": 0.1333
+          },
+          "area_ratio": 0.01479,
+          "severity": "Trung binh",
+          "score": 0.81
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "2696f824-d452-4e2b-9ebe-1f89588417f1",
+      "vehicle_id": "XE-017",
+      "timestamp": "2026-11-11T15:12:00",
+      "lat": 10.761843,
+      "lng": 106.66005,
+      "image_url": "images/vlcsnap_2025-03-16-15h23m07s115.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.8,
+          "bbox": {
+            "x_center": 0.5117,
+            "y_center": 0.725,
+            "width": 0.2703,
+            "height": 0.0611
+          },
+          "area_ratio": 0.01652,
+          "severity": "Trung binh",
+          "score": 0.8
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.8,
+          "bbox": {
+            "x_center": 0.7719,
+            "y_center": 0.6764,
+            "width": 0.2375,
+            "height": 0.0528
+          },
+          "area_ratio": 0.01253,
+          "severity": "Trung binh",
+          "score": 0.8
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.93,
+          "bbox": {
+            "x_center": 0.6734,
+            "y_center": 0.7458,
+            "width": 0.0437,
+            "height": 0.0472
+          },
+          "area_ratio": 0.00207,
+          "severity": "Nhe",
+          "score": 0.465
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.82,
+          "bbox": {
+            "x_center": 0.7648,
+            "y_center": 0.7736,
+            "width": 0.0359,
+            "height": 0.0528
+          },
+          "area_ratio": 0.0019,
+          "severity": "Nhe",
+          "score": 0.41
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "0e29b2d4-844b-4726-af9c-72c3d9bd7966",
+      "vehicle_id": "XE-018",
+      "timestamp": "2026-11-12T02:22:00",
+      "lat": 10.740111,
+      "lng": 106.605012,
+      "image_url": "images/vlcsnap-2025-02-18-17h06m28s723.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.48,
+          "bbox": {
+            "x_center": 0.0992,
+            "y_center": 0.6472,
+            "width": 0.2016,
+            "height": 0.1222
+          },
+          "area_ratio": 0.02464,
+          "severity": "Nang",
+          "score": 0.72
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.82,
+          "bbox": {
+            "x_center": 0.3727,
+            "y_center": 0.6569,
+            "width": 0.2516,
+            "height": 0.075
+          },
+          "area_ratio": 0.01887,
+          "severity": "Trung binh",
+          "score": 0.82
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "7962a40f-8025-4b19-a7a5-33efd0887110",
+      "vehicle_id": "XE-010",
+      "timestamp": "2026-11-03T23:23:00",
+      "lat": 10.739823,
+      "lng": 106.605151,
+      "image_url": "images/vlcsnap-2025-02-19-14h24m12s307.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.58,
+          "bbox": {
+            "x_center": 0.3266,
+            "y_center": 0.6222,
+            "width": 0.1344,
+            "height": 0.0444
+          },
+          "area_ratio": 0.00597,
+          "severity": "Nang",
+          "score": 1.74
+        },
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.41,
+          "bbox": {
+            "x_center": 0.3234,
+            "y_center": 0.6208,
+            "width": 0.1219,
+            "height": 0.0472
+          },
+          "area_ratio": 0.00576,
+          "severity": "Trung binh",
+          "score": 0.0
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.91,
+          "bbox": {
+            "x_center": 0.2938,
+            "y_center": 0.6236,
+            "width": 0.0312,
+            "height": 0.025
+          },
+          "area_ratio": 0.00078,
+          "severity": "Nhe",
+          "score": 0.455
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "1f8c644b-2569-4820-872f-044d0badcbe4",
+      "vehicle_id": "XE-003",
+      "timestamp": "2026-11-09T21:41:00",
+      "lat": 10.740013,
+      "lng": 106.60485,
+      "image_url": "images/vlcsnap-00075.jpg",
+      "status": "da_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.8,
+          "bbox": {
+            "x_center": 0.6656,
+            "y_center": 0.6583,
+            "width": 0.2188,
+            "height": 0.1333
+          },
+          "area_ratio": 0.02917,
+          "severity": "Nang",
+          "score": 1.2
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "a5dea0ce-1c7b-4073-b457-99ef798344b2",
+      "vehicle_id": "XE-009",
+      "timestamp": "2026-11-07T06:05:00",
+      "lat": 10.740149,
+      "lng": 106.604969,
+      "image_url": "images/vlcsnap_2025-03-16-15h21m36s825.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.7,
+          "bbox": {
+            "x_center": 0.5492,
+            "y_center": 0.7,
+            "width": 0.0766,
+            "height": 0.0889
+          },
+          "area_ratio": 0.00681,
+          "severity": "Nhe",
+          "score": 0.35
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "69e97b94-dcab-4afc-b8f8-86e2656001e8",
+      "vehicle_id": "XE-010",
+      "timestamp": "2026-11-05T18:57:00",
+      "lat": 10.740198,
+      "lng": 106.60506,
+      "image_url": "images/vlcsnap_2025-03-16-15h16m38s387.jpg",
+      "status": "da_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.7,
+          "bbox": {
+            "x_center": 0.2687,
+            "y_center": 0.6681,
+            "width": 0.1812,
+            "height": 0.0528
+          },
+          "area_ratio": 0.00957,
+          "severity": "Trung binh",
+          "score": 0.7
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.8,
+          "bbox": {
+            "x_center": 0.475,
+            "y_center": 0.6667,
+            "width": 0.1375,
+            "height": 0.0611
+          },
+          "area_ratio": 0.0084,
+          "severity": "Trung binh",
+          "score": 0.8
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.51,
+          "bbox": {
+            "x_center": 0.0766,
+            "y_center": 0.7014,
+            "width": 0.0844,
+            "height": 0.0417
+          },
+          "area_ratio": 0.00352,
+          "severity": "Trung binh",
+          "score": 1.02
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "e9a9342a-a634-43aa-9847-23ac39077d29",
+      "vehicle_id": "XE-008",
+      "timestamp": "2026-11-07T22:41:00",
+      "lat": 10.822888,
+      "lng": 106.629828,
+      "image_url": "images/vlcsnap-2025-02-19-13h53m36s587.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.47,
+          "bbox": {
+            "x_center": 0.2273,
+            "y_center": 0.7361,
+            "width": 0.2203,
+            "height": 0.1444
+          },
+          "area_ratio": 0.03182,
+          "severity": "Nang",
+          "score": 0.705
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.52,
+          "bbox": {
+            "x_center": 0.2023,
+            "y_center": 0.7125,
+            "width": 0.0891,
+            "height": 0.0528
+          },
+          "area_ratio": 0.0047,
+          "severity": "Nhe",
+          "score": 0.26
+        },
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.59,
+          "bbox": {
+            "x_center": 0.5164,
+            "y_center": 0.7333,
+            "width": 0.0703,
+            "height": 0.0333
+          },
+          "area_ratio": 0.00234,
+          "severity": "Nhe",
+          "score": 0.0
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.72,
+          "bbox": {
+            "x_center": 0.518,
+            "y_center": 0.7333,
+            "width": 0.0703,
+            "height": 0.0333
+          },
+          "area_ratio": 0.00234,
+          "severity": "Nhe",
+          "score": 0.72
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "077b3f24-15cf-436a-bd41-a9e879d35739",
+      "vehicle_id": "XE-002",
+      "timestamp": "2026-11-11T00:44:00",
+      "lat": 10.822932,
+      "lng": 106.630006,
+      "image_url": "images/vlcsnap-2025-02-18-18h31m35s101.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.44,
+          "bbox": {
+            "x_center": 0.4313,
+            "y_center": 0.6069,
+            "width": 0.1313,
+            "height": 0.1306
+          },
+          "area_ratio": 0.01714,
+          "severity": "Trung binh",
+          "score": 0.44
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "03c93d81-621a-4894-a6d7-11ecba57b6da",
+      "vehicle_id": "XE-018",
+      "timestamp": "2026-11-02T18:07:00",
+      "lat": 10.823089,
+      "lng": 106.630153,
+      "image_url": "images/vlcsnap-2025-02-19-14h50m11s149.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.67,
+          "bbox": {
+            "x_center": 0.1437,
+            "y_center": 0.6986,
+            "width": 0.1187,
+            "height": 0.0528
+          },
+          "area_ratio": 0.00627,
+          "severity": "Nang",
+          "score": 0.0
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "e1f71325-0e08-4ab3-aa2c-fbc338fe55db",
+      "vehicle_id": "XE-014",
+      "timestamp": "2026-11-05T06:44:00",
+      "lat": 10.822969,
+      "lng": 106.629987,
+      "image_url": "images/vlcsnap-2025-02-19-14h02m20s317.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.53,
+          "bbox": {
+            "x_center": 0.6539,
+            "y_center": 0.7153,
+            "width": 0.0547,
+            "height": 0.0417
+          },
+          "area_ratio": 0.00228,
+          "severity": "Nhe",
+          "score": 0.0
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.66,
+          "bbox": {
+            "x_center": 0.4789,
+            "y_center": 0.6639,
+            "width": 0.0328,
+            "height": 0.0667
+          },
+          "area_ratio": 0.00219,
+          "severity": "Nhe",
+          "score": 0.33
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.62,
+          "bbox": {
+            "x_center": 0.4602,
+            "y_center": 0.7167,
+            "width": 0.0266,
+            "height": 0.0833
+          },
+          "area_ratio": 0.00221,
+          "severity": "Nhe",
+          "score": 0.31
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.45,
+          "bbox": {
+            "x_center": 0.4539,
+            "y_center": 0.7514,
+            "width": 0.0328,
+            "height": 0.0806
+          },
+          "area_ratio": 0.00264,
+          "severity": "Nhe",
+          "score": 0.225
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "0bd0ed48-abee-48ae-9da5-f9cf790be6b2",
+      "vehicle_id": "XE-004",
+      "timestamp": "2026-11-01T22:33:00",
+      "lat": 10.822961,
+      "lng": 106.629936,
+      "image_url": "images/vlcsnap-2025-02-19-14h51m56s432.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.76,
+          "bbox": {
+            "x_center": 0.3258,
+            "y_center": 0.6819,
+            "width": 0.2297,
+            "height": 0.1028
+          },
+          "area_ratio": 0.02361,
+          "severity": "Nang",
+          "score": 1.14
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "1c82dccd-615b-4daf-9f7c-e33550e2f9f4",
+      "vehicle_id": "XE-008",
+      "timestamp": "2026-11-11T04:47:00",
+      "lat": 10.870169,
+      "lng": 106.802977,
+      "image_url": "images/vlcsnap-2025-02-18-17h05m45s656.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.5,
+          "bbox": {
+            "x_center": 0.2516,
+            "y_center": 0.6208,
+            "width": 0.5031,
+            "height": 0.2694
+          },
+          "area_ratio": 0.13556,
+          "severity": "Nang",
+          "score": 0.75
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.65,
+          "bbox": {
+            "x_center": 0.607,
+            "y_center": 0.5194,
+            "width": 0.1109,
+            "height": 0.1278
+          },
+          "area_ratio": 0.01418,
+          "severity": "Trung binh",
+          "score": 0.65
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.63,
+          "bbox": {
+            "x_center": 0.5992,
+            "y_center": 0.6653,
+            "width": 0.0766,
+            "height": 0.1639
+          },
+          "area_ratio": 0.01255,
+          "severity": "Trung binh",
+          "score": 0.63
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.55,
+          "bbox": {
+            "x_center": 0.5367,
+            "y_center": 0.4653,
+            "width": 0.0703,
+            "height": 0.125
+          },
+          "area_ratio": 0.00879,
+          "severity": "Trung binh",
+          "score": 0.55
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "a0f39e9a-875b-412c-ba84-e8cf1c5b464d",
+      "vehicle_id": "XE-001",
+      "timestamp": "2026-11-02T07:28:00",
+      "lat": 10.870171,
+      "lng": 106.803139,
+      "image_url": "images/vlcsnap-00100.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.43,
+          "bbox": {
+            "x_center": 0.2836,
+            "y_center": 0.7306,
+            "width": 0.3391,
+            "height": 0.1778
+          },
+          "area_ratio": 0.06028,
+          "severity": "Nang",
+          "score": 0.645
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.95,
+          "bbox": {
+            "x_center": 0.3305,
+            "y_center": 0.5958,
+            "width": 0.1609,
+            "height": 0.0861
+          },
+          "area_ratio": 0.01386,
+          "severity": "Trung binh",
+          "score": 0.95
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "e6dfd832-53b8-46a3-b940-7e042da2ec47",
+      "vehicle_id": "XE-013",
+      "timestamp": "2026-11-11T12:25:00",
+      "lat": 10.776823,
+      "lng": 106.700952,
+      "image_url": "images/vlcsnap-2025-02-19-14h08m40s522.jpg",
+      "status": "da_xac_minh",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.66,
+          "bbox": {
+            "x_center": 0.457,
+            "y_center": 0.675,
+            "width": 0.0734,
+            "height": 0.0444
+          },
+          "area_ratio": 0.00326,
+          "severity": "Trung binh",
+          "score": 0.0
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "633f2304-9b6b-4ba7-ae6b-40a3c57c2baf",
+      "vehicle_id": "XE-015",
+      "timestamp": "2026-11-04T11:53:00",
+      "lat": 10.776969,
+      "lng": 106.701183,
+      "image_url": "images/vlcsnap-2025-02-18-18h36m04s163.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.91,
+          "bbox": {
+            "x_center": 0.3742,
+            "y_center": 0.7,
+            "width": 0.1484,
+            "height": 0.1111
+          },
+          "area_ratio": 0.01649,
+          "severity": "Trung binh",
+          "score": 0.91
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "989b8284-04f9-4b3a-9f1a-063cc1636885",
+      "vehicle_id": "XE-010",
+      "timestamp": "2026-11-03T17:26:00",
+      "lat": 10.777187,
+      "lng": 106.701032,
+      "image_url": "images/vlcsnap-2025-02-19-14h49m06s136.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.8,
+          "bbox": {
+            "x_center": 0.4734,
+            "y_center": 0.7042,
+            "width": 0.1031,
+            "height": 0.1528
+          },
+          "area_ratio": 0.01576,
+          "severity": "Trung binh",
+          "score": 0.8
+        },
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.49,
+          "bbox": {
+            "x_center": 0.2766,
+            "y_center": 0.5431,
+            "width": 0.0437,
+            "height": 0.025
+          },
+          "area_ratio": 0.00109,
+          "severity": "Nhe",
+          "score": 0.0
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "c492c3a5-723c-4fff-ad75-fe9e495382b5",
+      "vehicle_id": "XE-019",
+      "timestamp": "2026-11-06T16:11:00",
+      "lat": 10.777001,
+      "lng": 106.701141,
+      "image_url": "images/vlcsnap-00023.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.81,
+          "bbox": {
+            "x_center": 0.3844,
+            "y_center": 0.6458,
+            "width": 0.1844,
+            "height": 0.1861
+          },
+          "area_ratio": 0.03431,
+          "severity": "Nang",
+          "score": 1.215
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.43,
+          "bbox": {
+            "x_center": 0.1305,
+            "y_center": 0.6361,
+            "width": 0.2172,
+            "height": 0.1333
+          },
+          "area_ratio": 0.02896,
+          "severity": "Nang",
+          "score": 0.645
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "b67174fa-0901-42cf-9d2e-d9b1dd25494f",
+      "vehicle_id": "XE-003",
+      "timestamp": "2026-11-08T00:29:00",
+      "lat": 10.800827,
+      "lng": 106.665145,
+      "image_url": "images/vlcsnap_2025-03-16-15h25m12s708.jpg",
+      "status": "da_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.68,
+          "bbox": {
+            "x_center": 0.3547,
+            "y_center": 0.7028,
+            "width": 0.0625,
+            "height": 0.0722
+          },
+          "area_ratio": 0.00451,
+          "severity": "Nhe",
+          "score": 0.34
+        },
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.87,
+          "bbox": {
+            "x_center": 0.4555,
+            "y_center": 0.6944,
+            "width": 0.0297,
+            "height": 0.0222
+          },
+          "area_ratio": 0.00066,
+          "severity": "Nhe",
+          "score": 0.0
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "3d56bbf0-428d-409e-a6ee-59c05d5aff92",
+      "vehicle_id": "XE-020",
+      "timestamp": "2026-11-01T16:51:00",
+      "lat": 10.755048,
+      "lng": 106.689968,
+      "image_url": "images/vlcsnap_2025-03-16-15h20m16s505.jpg",
+      "status": "da_sua",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.89,
+          "bbox": {
+            "x_center": 0.5617,
+            "y_center": 0.6986,
+            "width": 0.0828,
+            "height": 0.0917
+          },
+          "area_ratio": 0.00759,
+          "severity": "Nhe",
+          "score": 0.445
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.54,
+          "bbox": {
+            "x_center": 0.4734,
+            "y_center": 0.6903,
+            "width": 0.0594,
+            "height": 0.0972
+          },
+          "area_ratio": 0.00577,
+          "severity": "Nhe",
+          "score": 0.27
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "a237c7bb-0fe2-4447-877c-4d4cb19c60e3",
+      "vehicle_id": "XE-009",
+      "timestamp": "2026-11-03T13:46:00",
+      "lat": 10.838068,
+      "lng": 106.664926,
+      "image_url": "images/vlcsnap-2025-02-19-14h15m15s354.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.57,
+          "bbox": {
+            "x_center": 0.6086,
+            "y_center": 0.6778,
+            "width": 0.1109,
+            "height": 0.0833
+          },
+          "area_ratio": 0.00924,
+          "severity": "Nang",
+          "score": 0.0
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "3b7663f6-0393-4026-885f-7987e4b25afa",
+      "vehicle_id": "XE-015",
+      "timestamp": "2026-11-04T20:20:00",
+      "lat": 10.838172,
+      "lng": 106.665174,
+      "image_url": "images/vlcsnap-2025-02-18-23h24m49s466.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.47,
+          "bbox": {
+            "x_center": 0.4352,
+            "y_center": 0.6931,
+            "width": 0.1078,
+            "height": 0.275
+          },
+          "area_ratio": 0.02965,
+          "severity": "Nang",
+          "score": 0.705
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.76,
+          "bbox": {
+            "x_center": 0.243,
+            "y_center": 0.6611,
+            "width": 0.1516,
+            "height": 0.1222
+          },
+          "area_ratio": 0.01852,
+          "severity": "Trung binh",
+          "score": 0.76
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "08842b99-8deb-4e90-acd5-ff5eca707a13",
+      "vehicle_id": "XE-017",
+      "timestamp": "2026-11-04T06:25:00",
+      "lat": 10.837853,
+      "lng": 106.66494,
+      "image_url": "images/vlcsnap-2025-02-19-13h55m56s975.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.74,
+          "bbox": {
+            "x_center": 0.6117,
+            "y_center": 0.7139,
+            "width": 0.0797,
+            "height": 0.05
+          },
+          "area_ratio": 0.00398,
+          "severity": "Trung binh",
+          "score": 0.0
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.71,
+          "bbox": {
+            "x_center": 0.6102,
+            "y_center": 0.7167,
+            "width": 0.0797,
+            "height": 0.0444
+          },
+          "area_ratio": 0.00354,
+          "severity": "Trung binh",
+          "score": 1.42
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.45,
+          "bbox": {
+            "x_center": 0.6891,
+            "y_center": 0.6764,
+            "width": 0.1094,
+            "height": 0.0528
+          },
+          "area_ratio": 0.00577,
+          "severity": "Nhe",
+          "score": 0.225
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.7,
+          "bbox": {
+            "x_center": 0.7523,
+            "y_center": 0.7361,
+            "width": 0.0984,
+            "height": 0.0722
+          },
+          "area_ratio": 0.00711,
+          "severity": "Nhe",
+          "score": 0.35
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "e1eb1c95-e6dd-4b31-8edf-89c0ff8b0d50",
+      "vehicle_id": "XE-017",
+      "timestamp": "2026-11-01T08:08:00",
+      "lat": 10.838067,
+      "lng": 106.665022,
+      "image_url": "images/vlcsnap-2025-02-26-20h37m56s705.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.53,
+          "bbox": {
+            "x_center": 0.457,
+            "y_center": 0.6431,
+            "width": 0.0422,
+            "height": 0.0361
+          },
+          "area_ratio": 0.00152,
+          "severity": "Nhe",
+          "score": 0.53
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.56,
+          "bbox": {
+            "x_center": 0.4727,
+            "y_center": 0.6792,
+            "width": 0.0422,
+            "height": 0.0306
+          },
+          "area_ratio": 0.00129,
+          "severity": "Nhe",
+          "score": 0.56
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.64,
+          "bbox": {
+            "x_center": 0.468,
+            "y_center": 0.7111,
+            "width": 0.0422,
+            "height": 0.0444
+          },
+          "area_ratio": 0.00188,
+          "severity": "Nhe",
+          "score": 0.64
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.7,
+          "bbox": {
+            "x_center": 0.4961,
+            "y_center": 0.7431,
+            "width": 0.5078,
+            "height": 0.3139
+          },
+          "area_ratio": 0.1594,
+          "severity": "Nang",
+          "score": 1.05
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.57,
+          "bbox": {
+            "x_center": 0.1625,
+            "y_center": 0.7958,
+            "width": 0.1906,
+            "height": 0.1917
+          },
+          "area_ratio": 0.03654,
+          "severity": "Nang",
+          "score": 0.855
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.94,
+          "bbox": {
+            "x_center": 0.2695,
+            "y_center": 0.6931,
+            "width": 0.0859,
+            "height": 0.125
+          },
+          "area_ratio": 0.01074,
+          "severity": "Trung binh",
+          "score": 0.94
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "857f5ad9-7d4f-4f91-b875-cd6e9e19856a",
+      "vehicle_id": "XE-009",
+      "timestamp": "2026-11-02T13:31:00",
+      "lat": 10.838156,
+      "lng": 106.665097,
+      "image_url": "images/vlcsnap_2025-03-16-15h19m04s832.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.88,
+          "bbox": {
+            "x_center": 0.4336,
+            "y_center": 0.7389,
+            "width": 0.1047,
+            "height": 0.0444
+          },
+          "area_ratio": 0.00465,
+          "severity": "Nhe",
+          "score": 0.44
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "193a2120-3d45-4260-9335-5c00cb17f999",
+      "vehicle_id": "XE-007",
+      "timestamp": "2026-11-09T01:43:00",
+      "lat": 10.718054,
+      "lng": 106.739906,
+      "image_url": "images/vlcsnap-2025-02-18-18h41m47s916.jpg",
+      "status": "da_xac_minh",
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.73,
+          "bbox": {
+            "x_center": 0.7016,
+            "y_center": 0.6806,
+            "width": 0.0531,
+            "height": 0.0444
+          },
+          "area_ratio": 0.00236,
+          "severity": "Nhe",
+          "score": 0.0
+        },
+        {
+          "class_id": 2,
+          "class_name": "manhole",
+          "confidence": 0.79,
+          "bbox": {
+            "x_center": 0.4641,
+            "y_center": 0.55,
+            "width": 0.0656,
+            "height": 0.0444
+          },
+          "area_ratio": 0.00292,
+          "severity": "Nhe",
+          "score": 0.0
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "1d378563-2a3a-40e4-a25d-f5d17f589de5",
+      "vehicle_id": "XE-002",
+      "timestamp": "2026-11-02T07:12:00",
+      "lat": 10.718054,
+      "lng": 106.740132,
+      "image_url": "images/vlcsnap-2025-02-18-18h33m15s549.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.9,
+          "bbox": {
+            "x_center": 0.5102,
+            "y_center": 0.6542,
+            "width": 0.0641,
+            "height": 0.0972
+          },
+          "area_ratio": 0.00623,
+          "severity": "Nang",
+          "score": 2.7
+        }
+      ],
+      "is_simulated": true
+    },
+    {
+      "report_id": "e517dae0-f128-47c2-b8e7-14ec98b06716",
+      "vehicle_id": "XE-015",
+      "timestamp": "2026-11-07T12:38:00",
+      "lat": 10.718082,
+      "lng": 106.740024,
+      "image_url": "images/20250219_164754.jpg",
+      "status": "cho_xac_minh",
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.58,
+          "bbox": {
+            "x_center": 0.5234,
+            "y_center": 0.4375,
+            "width": 0.1531,
+            "height": 0.1139
+          },
+          "area_ratio": 0.01744,
+          "severity": "Nang",
+          "score": 1.74
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.47,
+          "bbox": {
+            "x_center": 0.4938,
+            "y_center": 0.5708,
+            "width": 0.0875,
+            "height": 0.0806
+          },
+          "area_ratio": 0.00705,
+          "severity": "Nang",
+          "score": 1.41
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.94,
+          "bbox": {
+            "x_center": 0.2836,
+            "y_center": 0.4819,
+            "width": 0.5734,
+            "height": 0.3306
+          },
+          "area_ratio": 0.18955,
+          "severity": "Nang",
+          "score": 1.41
+        },
+        {
+          "class_id": 1,
+          "class_name": "crack",
+          "confidence": 0.49,
+          "bbox": {
+            "x_center": 0.1586,
+            "y_center": 0.9569,
+            "width": 0.1922,
+            "height": 0.075
+          },
+          "area_ratio": 0.01441,
+          "severity": "Trung binh",
+          "score": 0.49
+        }
+      ],
+      "is_simulated": true
+    }
+  ]
+}

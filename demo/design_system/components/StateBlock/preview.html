@@ -1,0 +1,13 @@
+<!-- @dsCard group="Phản hồi" height=320 width=1100 subtitle="Rỗng, đang tải, lỗi, ngoại tuyến" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"></head>
+<body>
+
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:20px">
+  <div class="rd-state"><span class="rd-state__icon"><i class="fa-solid fa-inbox"></i></span><p class="rd-state__title">Không còn báo cáo nào cần duyệt.</p><span>Báo cáo mới sẽ hiện ở đây.</span></div>
+  <div class="rd-state" aria-busy="true"><div class="rd-skel" style="width:56px;height:56px;border-radius:50%"></div><div class="rd-skel" style="width:70%;height:16px"></div><div class="rd-skel" style="width:50%;height:12px"></div></div>
+  <div class="rd-state rd-state--error"><span class="rd-state__icon"><i class="fa-solid fa-triangle-exclamation"></i></span><p class="rd-state__title">Không tải được danh sách ổ gà.</p><span>Kiểm tra kết nối rồi thử lại.</span><button class="rd-btn rd-btn--secondary"><i class="fa-solid fa-rotate-right"></i>Thử lại</button></div>
+  <div class="rd-state rd-state--offline"><span class="rd-state__icon"><i class="fa-solid fa-cloud-arrow-up"></i></span><p class="rd-state__title">Đang ngoại tuyến.</p><span>Báo cáo sẽ tự gửi khi có mạng.</span></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+</body></html>

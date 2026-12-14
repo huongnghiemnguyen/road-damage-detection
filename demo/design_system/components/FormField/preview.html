@@ -1,0 +1,17 @@
+<!-- @dsCard group="Biểu mẫu" height=260 subtitle="Ô nhập, ô tìm kiếm, chọn, lỗi" -->
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"></head>
+<body>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:20px">
+  <div class="rd-field"><label class="rd-label" for="q">Tìm kiếm</label>
+    <div class="rd-control"><i class="fa-solid fa-magnifying-glass rd-control__icon"></i><input id="q" class="rd-input" placeholder="Mã ổ gà, mã xe, khu vực"></div></div>
+  <div class="rd-field"><label class="rd-label" for="s">Trạng thái</label>
+    <select id="s" class="rd-input"><option>Tất cả trạng thái</option><option>Chờ xác minh</option><option>Đã xác minh</option><option>Đã sửa</option></select></div>
+  <div class="rd-field"><label class="rd-label" for="t">Ngưỡng nhận tự động</label>
+    <input id="t" class="rd-input rd-tnum" value="0,50"><span class="rd-help">Báo cáo có độ tin cậy từ mức này trở lên được nhận tự động.</span></div>
+  <div class="rd-field rd-field--error"><label class="rd-label" for="e">Ngưỡng chờ duyệt</label>
+    <input id="e" class="rd-input rd-tnum" value="0,62" aria-invalid="true"><span class="rd-help">Phải nhỏ hơn ngưỡng nhận (0,50).</span></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+</body></html>

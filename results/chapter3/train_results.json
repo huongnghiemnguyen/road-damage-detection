@@ -1,0 +1,419 @@
+{
+  "moi_truong": {
+    "gpu": "Tesla T4",
+    "ultralytics": "8.4.211",
+    "torch": "2.14.1+cu130",
+    "epochs": 50,
+    "imgsz": 640,
+    "batch": 16,
+    "seed": 42,
+    "patience": 15,
+    "aug": {
+      "fliplr": 0.5,
+      "flipud": 0.0,
+      "degrees": 0.0,
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "mosaic": 1.0,
+      "mixup": 0.0
+    }
+  },
+  "chia_tap": {
+    "train": {
+      "so_anh": 1402,
+      "so_doi_tuong": 3277
+    },
+    "val": {
+      "so_anh": 401,
+      "so_doi_tuong": 965
+    },
+    "test": {
+      "so_anh": 201,
+      "so_doi_tuong": 477
+    }
+  },
+  "huan_luyen": {
+    "YOLOv8n": {
+      "weights": "yolov8n.pt",
+      "imgsz": 640,
+      "extra": {},
+      "so_epoch_chay": 50,
+      "epoch_tot_nhat": 50,
+      "thoi_gian_phut": 20.3,
+      "so_tham_so_trieu": 3.14
+    },
+    "YOLOv8s": {
+      "weights": "yolov8s.pt",
+      "imgsz": 640,
+      "extra": {},
+      "so_epoch_chay": 50,
+      "epoch_tot_nhat": 44,
+      "thoi_gian_phut": 23.7,
+      "so_tham_so_trieu": 11.14
+    },
+    "YOLO11n": {
+      "weights": "yolo11n.pt",
+      "imgsz": 640,
+      "extra": {},
+      "so_epoch_chay": 50,
+      "epoch_tot_nhat": 50,
+      "thoi_gian_phut": 21.8,
+      "so_tham_so_trieu": 2.61
+    },
+    "YOLO11n_imgsz960": {
+      "weights": "yolo11n.pt",
+      "imgsz": 960,
+      "extra": {},
+      "so_epoch_chay": 50,
+      "epoch_tot_nhat": 50,
+      "thoi_gian_phut": 37.8,
+      "so_tham_so_trieu": 2.61
+    }
+  },
+  "loss": {
+    "YOLOv8n": {
+      "val_box_loss_cuoi": 2.1346,
+      "val_box_loss_thap_nhat": 2.094,
+      "epoch_val_box_loss_thap_nhat": 36,
+      "train_box_loss_cuoi": 1.5932
+    },
+    "YOLOv8s": {
+      "val_box_loss_cuoi": 2.1536,
+      "val_box_loss_thap_nhat": 2.086,
+      "epoch_val_box_loss_thap_nhat": 21,
+      "train_box_loss_cuoi": 1.4443
+    },
+    "YOLO11n": {
+      "val_box_loss_cuoi": 2.0737,
+      "val_box_loss_thap_nhat": 2.0525,
+      "epoch_val_box_loss_thap_nhat": 40,
+      "train_box_loss_cuoi": 1.6726
+    }
+  },
+  "val": {
+    "YOLOv8n": {
+      "P": 0.565,
+      "R": 0.4846,
+      "F1": 0.5217,
+      "mAP50": 0.4877,
+      "mAP50-95": 0.2062,
+      "theo_lop": {
+        "pothole": {
+          "P": 0.4962,
+          "R": 0.403,
+          "AP50": 0.3844,
+          "AP50-95": 0.1452
+        },
+        "crack": {
+          "P": 0.4397,
+          "R": 0.3755,
+          "AP50": 0.3475,
+          "AP50-95": 0.1357
+        },
+        "manhole": {
+          "P": 0.7592,
+          "R": 0.6753,
+          "AP50": 0.7313,
+          "AP50-95": 0.3377
+        }
+      },
+      "save_dir": "/content/drive/MyDrive/KHDLUD_chuong3/runs/eval/YOLOv8n_val"
+    },
+    "YOLOv8s": {
+      "P": 0.5866,
+      "R": 0.5088,
+      "F1": 0.5449,
+      "mAP50": 0.5124,
+      "mAP50-95": 0.2157,
+      "theo_lop": {
+        "pothole": {
+          "P": 0.5794,
+          "R": 0.3772,
+          "AP50": 0.4082,
+          "AP50-95": 0.1453
+        },
+        "crack": {
+          "P": 0.4493,
+          "R": 0.4061,
+          "AP50": 0.3669,
+          "AP50-95": 0.1412
+        },
+        "manhole": {
+          "P": 0.7311,
+          "R": 0.7429,
+          "AP50": 0.7622,
+          "AP50-95": 0.3607
+        }
+      },
+      "save_dir": "/content/drive/MyDrive/KHDLUD_chuong3/runs/eval/YOLOv8s_val"
+    },
+    "YOLO11n": {
+      "P": 0.5557,
+      "R": 0.5186,
+      "F1": 0.5365,
+      "mAP50": 0.5125,
+      "mAP50-95": 0.2187,
+      "theo_lop": {
+        "pothole": {
+          "P": 0.529,
+          "R": 0.4128,
+          "AP50": 0.4132,
+          "AP50-95": 0.1471
+        },
+        "crack": {
+          "P": 0.4055,
+          "R": 0.4092,
+          "AP50": 0.3633,
+          "AP50-95": 0.1461
+        },
+        "manhole": {
+          "P": 0.7325,
+          "R": 0.7339,
+          "AP50": 0.7611,
+          "AP50-95": 0.3627
+        }
+      },
+      "save_dir": "/content/drive/MyDrive/KHDLUD_chuong3/runs/eval/YOLO11n_val"
+    },
+    "YOLO11n_imgsz960": {
+      "P": 0.5616,
+      "R": 0.5394,
+      "F1": 0.5503,
+      "mAP50": 0.5348,
+      "mAP50-95": 0.225,
+      "theo_lop": {
+        "pothole": {
+          "P": 0.5223,
+          "R": 0.4128,
+          "AP50": 0.4128,
+          "AP50-95": 0.157
+        },
+        "crack": {
+          "P": 0.4346,
+          "R": 0.4219,
+          "AP50": 0.3877,
+          "AP50-95": 0.1456
+        },
+        "manhole": {
+          "P": 0.7279,
+          "R": 0.7835,
+          "AP50": 0.8038,
+          "AP50-95": 0.3722
+        }
+      },
+      "save_dir": "/content/drive/MyDrive/KHDLUD_chuong3/runs/eval/YOLO11n_imgsz960_val"
+    }
+  },
+  "toc_do": {
+    "YOLOv8n": {
+      "ms_moi_anh": 8.14,
+      "FPS": 122.9
+    },
+    "YOLOv8s": {
+      "ms_moi_anh": 8.87,
+      "FPS": 112.7
+    },
+    "YOLO11n": {
+      "ms_moi_anh": 13.97,
+      "FPS": 71.6
+    },
+    "YOLO11n_imgsz960": {
+      "ms_moi_anh": 11.71,
+      "FPS": 85.4
+    }
+  },
+  "mo_hinh_chon_vong_1": "YOLO11n",
+  "mo_hinh_cuoi_cung": {
+    "ten": "YOLO11n_imgsz960",
+    "imgsz": 960
+  },
+  "test": {
+    "YOLOv8n": {
+      "P": 0.56,
+      "R": 0.539,
+      "F1": 0.5493,
+      "mAP50": 0.545,
+      "mAP50-95": 0.2364,
+      "theo_lop": {
+        "pothole": {
+          "P": 0.5089,
+          "R": 0.5403,
+          "AP50": 0.5371,
+          "AP50-95": 0.2166
+        },
+        "crack": {
+          "P": 0.4251,
+          "R": 0.368,
+          "AP50": 0.3468,
+          "AP50-95": 0.1271
+        },
+        "manhole": {
+          "P": 0.7461,
+          "R": 0.7087,
+          "AP50": 0.751,
+          "AP50-95": 0.3653
+        }
+      },
+      "save_dir": "/content/drive/MyDrive/KHDLUD_chuong3/runs/eval/YOLOv8n_test"
+    },
+    "YOLOv8s": {
+      "P": 0.6299,
+      "R": 0.5635,
+      "F1": 0.5948,
+      "mAP50": 0.5888,
+      "mAP50-95": 0.2526,
+      "theo_lop": {
+        "pothole": {
+          "P": 0.6421,
+          "R": 0.5565,
+          "AP50": 0.6107,
+          "AP50-95": 0.2382
+        },
+        "crack": {
+          "P": 0.4579,
+          "R": 0.368,
+          "AP50": 0.3307,
+          "AP50-95": 0.121
+        },
+        "manhole": {
+          "P": 0.7898,
+          "R": 0.766,
+          "AP50": 0.825,
+          "AP50-95": 0.3987
+        }
+      },
+      "save_dir": "/content/drive/MyDrive/KHDLUD_chuong3/runs/eval/YOLOv8s_test"
+    },
+    "YOLO11n": {
+      "P": 0.5795,
+      "R": 0.4985,
+      "F1": 0.536,
+      "mAP50": 0.5236,
+      "mAP50-95": 0.2321,
+      "theo_lop": {
+        "pothole": {
+          "P": 0.5155,
+          "R": 0.4355,
+          "AP50": 0.463,
+          "AP50-95": 0.1902
+        },
+        "crack": {
+          "P": 0.4239,
+          "R": 0.332,
+          "AP50": 0.3338,
+          "AP50-95": 0.127
+        },
+        "manhole": {
+          "P": 0.7992,
+          "R": 0.7282,
+          "AP50": 0.7742,
+          "AP50-95": 0.3792
+        }
+      },
+      "save_dir": "/content/drive/MyDrive/KHDLUD_chuong3/runs/eval/YOLO11n_test"
+    },
+    "YOLO11n_imgsz960": {
+      "P": 0.5536,
+      "R": 0.5756,
+      "F1": 0.5644,
+      "mAP50": 0.5475,
+      "mAP50-95": 0.2439,
+      "theo_lop": {
+        "pothole": {
+          "P": 0.4853,
+          "R": 0.5403,
+          "AP50": 0.4924,
+          "AP50-95": 0.225
+        },
+        "crack": {
+          "P": 0.4384,
+          "R": 0.4,
+          "AP50": 0.3702,
+          "AP50-95": 0.1419
+        },
+        "manhole": {
+          "P": 0.7372,
+          "R": 0.7864,
+          "AP50": 0.78,
+          "AP50-95": 0.3647
+        }
+      },
+      "save_dir": "/content/drive/MyDrive/KHDLUD_chuong3/runs/eval/YOLO11n_imgsz960_test"
+    }
+  },
+  "toc_do_do_lai": {
+    "gpu": "Tesla T4",
+    "so_anh": 201,
+    "ket_qua": {
+      "YOLOv8n": {
+        "imgsz": 640,
+        "ms_moi_anh": 7.99,
+        "ms_suy_luan": 6.2,
+        "FPS": 125.2,
+        "ms_3_luot": [
+          7.99,
+          8.0,
+          7.46
+        ]
+      },
+      "YOLOv8s": {
+        "imgsz": 640,
+        "ms_moi_anh": 7.86,
+        "ms_suy_luan": 6.16,
+        "FPS": 127.2,
+        "ms_3_luot": [
+          7.99,
+          7.86,
+          7.63
+        ]
+      },
+      "YOLO11n": {
+        "imgsz": 640,
+        "ms_moi_anh": 10.09,
+        "ms_suy_luan": 8.36,
+        "FPS": 99.1,
+        "ms_3_luot": [
+          10.09,
+          9.44,
+          11.65
+        ]
+      },
+      "YOLO11n_imgsz960": {
+        "imgsz": 960,
+        "ms_moi_anh": 10.71,
+        "ms_suy_luan": 7.72,
+        "FPS": 93.3,
+        "ms_3_luot": [
+          14.36,
+          10.71,
+          10.69
+        ]
+      }
+    }
+  },
+  "video": {
+    "ten_file": "demovideo.mp4",
+    "fps_goc": 30.0,
+    "so_khung_hinh": 273,
+    "do_phan_giai": "2560x1440",
+    "thoi_luong_giay": 9.1,
+    "imgsz": 960,
+    "conf": 0.25,
+    "fps_xu_ly_trung_binh": 7.0,
+    "so_khung_co_phat_hien": 138,
+    "ti_le_khung_co_phat_hien_pct": 50.5,
+    "tong_phat_hien_theo_lop": {
+      "pothole": 132,
+      "crack": 54,
+      "manhole": 1
+    },
+    "so_khung_co_lop": {
+      "pothole": 110,
+      "crack": 54,
+      "manhole": 1
+    }
+  }
+}
