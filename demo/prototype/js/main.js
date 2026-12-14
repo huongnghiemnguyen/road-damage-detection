@@ -50,9 +50,10 @@
       '<div class="rd-field"><label class="rd-label" for="pt-p">Mật khẩu</label><div class="rd-control">' + ic('lock', 'rd-control__icon') + '<input id="pt-p" type="password" class="rd-input" autocomplete="current-password" placeholder="Nhập mật khẩu"><button type="button" class="rd-btn rd-btn--ghost rd-btn--icon rd-control__action" id="pt-eye" aria-label="Hiện mật khẩu">' + ic('eye-slash') + '</button></div></div>' +
       '<div class="rd-banner rd-banner--danger" id="pt-login-err" role="alert" hidden>' + ic('triangle-exclamation') + '<span id="pt-login-msg">Prototype chưa có máy chủ. Chọn một vai trò demo bên dưới.</span></div>' +
       '<button class="rd-btn rd-btn--primary rd-btn--block" id="pt-login-btn">Đăng nhập</button>' +
-      (SRE.server ? '' : '<div class="rd-banner rd-banner--warning">' + ic('plug-circle-xmark') + '<span>' + (location.protocol === 'file:'
-        ? 'Chưa kết nối máy chủ. Chạy <b>start_server.bat</b> (hoặc <code>python -m server run</code>) rồi mở <b>http://smartroadeyes.localhost/</b> để đăng nhập bằng tài khoản thật.'
-        : 'Đây là bản trình diễn trên web, không kết nối được máy chủ. Tài khoản thật chỉ dùng được khi chạy máy chủ trên máy: http://smartroadeyes.localhost/') + '</span></div>' +
+      (SRE.server ? '' : (location.protocol === 'file:'
+        ? '<div class="rd-banner rd-banner--warning">' + ic('plug-circle-xmark') + '<span>Chưa kết nối máy chủ. Chạy <b>start_server.bat</b> (hoặc <code>python -m server run</code>) rồi mở <b>http://smartroadeyes.localhost/</b> để đăng nhập bằng tài khoản thật.</span></div>'
+        // Bản đăng trên web (GitHub Pages): không có máy chủ là bình thường, nên báo nhẹ nhàng thay vì như lỗi.
+        : '<div class="rd-banner" style="background:var(--brand-soft);color:var(--brand-ink);border-color:transparent">' + ic('circle-info') + '<span>Bản trình diễn trực tuyến: chọn một vai trò bên dưới để vào dashboard, không cần mật khẩu.</span></div>') +
       '<div class="pt-login__roles"><p class="rd-login__note" style="text-align:left">Chế độ demo, không có máy chủ:</p>' +
       roles.map(function (r) { return '<button type="button" class="rd-btn rd-btn--secondary rd-btn--block" style="justify-content:flex-start" data-role="' + r[0] + '" data-name="' + r[1] + '" data-init="' + r[2] + '">' + ic('user-shield') + '<span style="flex:1;text-align:left">' + r[3] + '<br><small class="rd-muted" style="font-weight:500">' + r[4] + '</small></span></button>'; }).join('') +
       '</div>') + '<p class="rd-login__note">Chỉ dành cho nhân viên quản lý. Tài khoản do quản trị viên cấp.</p></form></div>';
