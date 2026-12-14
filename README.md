@@ -3,7 +3,10 @@
 Detects 3 classes: pothole, crack, manhole from vehicle-mounted camera images,
 to support road maintenance decisions. (Báo cáo và ghi chú viết bằng tiếng Việt.)
 
+**Live demo:** https://huongnghiemnguyen.github.io/road-damage-detection/ (UI prototype, simulated data)
+
 ## Structure
+
 | Folder | Content |
 |---|---|
 | `data/raw/` | Original Kaggle Road Damage Dataset: images, polygon labels, YOLO labels, COCO |
